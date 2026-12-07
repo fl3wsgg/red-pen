@@ -7,8 +7,6 @@
 
 <p align="center">A Claude skill that edits AI tells out of your writing, so landing pages, emails, posts and CVs read like a person wrote them.</p>
 
-![Red Pen](assets/cover.jpg)
-
 ## Why
 
 Readers now spot AI writing within a line or two, and once they do they stop trusting it. A recruiter who reads "played a pivotal role in fostering a vibrant culture" assumes nobody wrote it and nobody checked it. A visitor who lands on "unlock seamless, powerful workflows" learns nothing about the product and leaves.
